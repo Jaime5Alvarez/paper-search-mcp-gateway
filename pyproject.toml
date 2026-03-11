@@ -1,0 +1,17 @@
+[project]
+name = "paper-search-mcp-gateway"
+version = "0.1.0"
+description = "FastMCP gateway for paper-search-mcp — search academic papers from arXiv, PubMed, bioRxiv, etc."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=3.1.0,<4.0",
+    "paper-search-mcp>=0.1.3",
+    "ruff>=0.15.5",
+]
+
+[project.scripts]
+paper-search-gateway = "main:mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["main.py"]
