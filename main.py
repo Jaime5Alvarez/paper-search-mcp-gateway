@@ -28,4 +28,4 @@ paper_search_config = {
 }
 mcp.mount(create_proxy(paper_search_config), namespace="paper-search-mcp")
 if __name__ == "__main__":
-    mcp.run(transport="http", host=os.environ.get("HOST", "0.0.0.0"), port=os.environ.get("PORT", 8000))
+    mcp.run(transport="http", host=os.environ.get("HOST", "0.0.0.0"), port=int(os.environ.get("PORT", 8000)))
